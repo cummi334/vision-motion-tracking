@@ -18,3 +18,6 @@ __pycache__/
 # Model weights
 *.pt
 *.onnx
+
+# Screenshots
+results/screenshot_*.png
